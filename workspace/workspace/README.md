@@ -70,6 +70,9 @@ The historical baseline is about 60.6%, while the optimized model improves proje
 
 - `notebook.ipynb`: full analysis, plots, and model training
 - `recipe_site_traffic_2212.csv`: source dataset
+- `DS0025645893848.pdf`: obtained certificate
+- `Practical+-+DSP+-+Recipe+Site+Traffic+-+2212.pdf`: project requirements
+- `Data Scientist in Python Certificate.pdf`: certificate for completing all courses.
 
 ## How to Run
 
